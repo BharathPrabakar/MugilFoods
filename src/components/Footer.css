@@ -229,3 +229,35 @@
     gap: 0.65rem;
   }
 }
+
+
+/* Instagram link */
+.footer-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  color: #f4e9df;
+  font-family: var(--font-sans);
+  font-size: 0.925rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-instagram-link:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.footer-instagram-link:focus-visible {
+  outline: 2px solid #feda75;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.footer-instagram-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}

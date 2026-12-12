@@ -29,6 +29,27 @@ export default function Footer() {
               {BRAND_NAME} by {SITE_NAME} — Leading wholesale tamarind manufacturer and processor in Dharmapuri, Tamil Nadu.
             </p>
             <span className="footer-origin-badge">Dharmapuri, Tamil Nadu • Custom & Bulk Packaging Available</span>
+            <a
+              className="footer-instagram-link"
+              href="https://www.instagram.com/mugiltamarind/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Mugil Tamarind on Instagram (opens in a new tab)"
+            >
+              <svg className="footer-instagram-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="footer-instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stopColor="#feda75" />
+                    <stop offset="50%" stopColor="#d62976" />
+                    <stop offset="100%" stopColor="#4f5bd5" />
+                  </linearGradient>
+                </defs>
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="url(#footer-instagram-gradient)" strokeWidth="2" />
+                <circle cx="12" cy="12" r="4" stroke="url(#footer-instagram-gradient)" strokeWidth="2" />
+                <circle cx="17.5" cy="6.5" r="1.2" fill="#d62976" />
+              </svg>
+              <span>Follow us on Instagram</span>
+            </a>
           </div>
 
           {/* Quick Links */}
